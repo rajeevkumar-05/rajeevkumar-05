@@ -1,292 +1,82 @@
 <div align="center">
 
-# `RAJEEV@GITHUB:~$`
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=200&section=header&text=Rajeev%20Kumar&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20%C2%B7%20Backend%20%C2%B7%20AI%2FML&descAlignY=58&descSize=18" width="100%" alt="Rajeev Kumar banner"/>
 
-### Full Stack Developer • AI/ML • Backend Engineering
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=CSE+undergrad+%40+BMSIT%26M%2C+Bengaluru;Building+full-stack+and+backend+systems;Applying+machine+learning+to+real+problems;Learning+by+shipping+projects" alt="Typing intro"/></a>
 
-`BUILDING` • `LEARNING` • `SHIPPING`
+<br/>
 
-</div>
-
----
-
-<div align="center">
-
-```text
-┌─────────────────────────────────────────────────────────┐
-│                    SYSTEM.INFO                          │
-├─────────────────────────────────────────────────────────┤
-│                                                         │
-│  NAME       Rajeev Kumar                                │
-│  ROLE       Full Stack + AI/ML Developer                │
-│  FOCUS      Backend • AI/ML • Web Systems               │
-│  EDUCATION  B.E. Computer Science                       │
-│  COLLEGE    BMS Institute of Technology & Management    │
-│  CGPA       8.76                                        │
-│  LOCATION   Bengaluru, India                            │
-│  STATUS     Building • Learning • Shipping              │
-│                                                         │
-└─────────────────────────────────────────────────────────┘
-```
+<a href="https://www.linkedin.com/in/rajeev-kumar-88a1252a3/"><img src="https://img.shields.io/badge/-LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn"/></a>
+<a href="mailto:rajeevkumar642006@gmail.com"><img src="https://img.shields.io/badge/-Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=f7768e" alt="Email"/></a>
+<a href="https://www.youtube.com/@RajeevKumar-45-05"><img src="https://img.shields.io/badge/-YouTube-1a1b27?style=for-the-badge&logo=youtube&logoColor=ff0000" alt="YouTube"/></a>
+<a href="https://www.instagram.com/rajeev_bhardwaj0611/"><img src="https://img.shields.io/badge/-Instagram-1a1b27?style=for-the-badge&logo=instagram&logoColor=e4405f" alt="Instagram"/></a>
 
 </div>
 
----
+<br/>
 
-# 👨‍💻 ABOUT ME
+<table align="center"><tr><td>
 
-I'm **Rajeev Kumar**, a Computer Science and Engineering
-undergraduate at **BMS Institute of Technology and Management**.
-
-I enjoy building practical software systems and exploring
-the intersection of **full-stack development, backend
-engineering, and AI/ML**.
-
-My current focus is on:
-
-- Full-Stack Development
-- Backend Engineering
-- AI / Machine Learning
-- Data Structures & Algorithms
-- Database Systems
-- Building real-world software projects
-
-I believe in learning by building, solving problems
-consistently, and turning ideas into working software.
-
----
-
-# ⚡ TECH STACK
-
-### 💻 Languages
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🌐 Frontend
-
-`React` • `Next.js` • `HTML` • `CSS` • `Tailwind CSS`
-
-### ⚙️ Backend
-
-`Node.js` • `Express.js` • `REST APIs`
-
-### 🤖 AI / ML
-
-`Python` • `Machine Learning` • `AI` • `Data Science`
-
-### 🗄️ Databases
-
-`PostgreSQL` • `MongoDB` • `MySQL`
-
-### 🛠️ Tools
-
-`Git` • `GitHub` • `Docker` • `Linux` • `Postman`
-
----
-
-# 🚀 FEATURED PROJECTS
-
-## 💊 Drug Side Effect Risk Predictor
-
-### AI/ML-Based Drug Side Effect Risk Prediction
-
-A machine-learning project focused on analyzing
-drug-related data and predicting potential side-effect
-risks based on the available dataset.
-
-### 🔬 Key Areas
-
-- Data preprocessing
-- Exploratory data analysis
-- Feature engineering
-- Machine learning
-- Risk prediction
-- Model evaluation
-- Data-driven insights
-
-### 🧰 Technologies
-
-`Python` `Machine Learning` `Pandas` `NumPy`
-
-🔗 **Repository:** [View Project](YOUR_DRUG_PROJECT_URL)
-
----
-
-## 🌐 ForgeWeb
-
-### Full-Stack Web Application
-
-A modern full-stack web project focused on building
-a complete application with frontend, backend,
-API integration, and database functionality.
-
-### 🔧 Key Areas
-
-- Frontend development
-- Backend APIs
-- Authentication
-- Database integration
-- Responsive UI
-- REST API development
-
-### 🧰 Technologies
-
-`TypeScript` `React` `Node.js` `Express` `Database`
-
-🔗 **Repository:** [View Project](YOUR_FORGEWEB_URL)
-
----
-
-# 🛠️ CURRENTLY BUILDING
-
-```text
-┌─────────────────────────────────────────────────────────┐
-│                     CURRENT STATUS                      │
-├─────────────────────────────────────────────────────────┤
-│                                                         │
-│  [01] 💊 Drug Side Effect Risk Predictor               │
-│       └── Machine Learning + Healthcare AI              │
-│                                                         │
-│  [02] 🌐 ForgeWeb                                       │
-│       └── Full-Stack Web Development                    │
-│                                                         │
-│  [03] 🧠 Data Structures & Algorithms                   │
-│       └── Consistent Problem Solving                    │
-│                                                         │
-│  [04] 🚀 Software Engineering                           │
-│       └── Building practical real-world projects        │
-│                                                         │
-└─────────────────────────────────────────────────────────┘
+```python
+rajeev = {
+    "role":      "Full-Stack + AI/ML Developer",
+    "education": "B.E. Computer Science, BMS Institute of Technology & Management",
+    "cgpa":      8.76,
+    "location":  "Bengaluru, India",
+    "focus":     ["Backend Engineering", "AI / ML", "Web Systems"],
+    "learning":  ["System Design", "Advanced DSA", "Production-ready Backends"],
+}
 ```
 
----
-
-# 🧠 DSA JOURNEY
-
-I'm consistently working on Data Structures and
-Algorithms to improve my problem-solving and
-algorithmic thinking.
-
-### Areas I'm working on
-
-`Arrays` • `Strings` • `Linked Lists` • `Stacks` • `Queues`
-
-`Trees` • `Graphs` • `Binary Search` • `Recursion` • `DP`
-
-### Problem Solving Philosophy
-
-```text
-UNDERSTAND
-     ↓
-BREAK THE PROBLEM
-     ↓
-FIND THE PATTERN
-     ↓
-DESIGN THE SOLUTION
-     ↓
-CODE
-     ↓
-TEST
-     ↓
-OPTIMIZE
-```
-
----
-
-# 📊 GITHUB ANALYTICS
+</td></tr></table>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rajeevkumar-05&show_icons=true&theme=tokyonight&hide_border=true" />
+<h3>Tech Stack</h3>
 
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajeevkumar-05&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://skillicons.dev/icons?i=cpp,java,py,js,ts,kotlin&theme=dark" alt="Languages: C++, Java, Python, JavaScript, TypeScript, Kotlin"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,nodejs,express&theme=dark" alt="Web: React, Next.js, HTML, CSS, Tailwind, Node.js, Express"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,linux,git,github,postman&theme=dark" alt="Data and tools: PostgreSQL, MySQL, MongoDB, Docker, Linux, Git, GitHub, Postman"/>
 
 </div>
 
----
+<br/>
 
-# 📈 CONTRIBUTION ACTIVITY
+<h3 align="center">Featured Projects</h3>
 
-<div align="center">
+| Project | What it does | Stack |
+|---|---|---|
+| [**ShapeIn3D**](https://github.com/rajeevkumar-05/ShapeIn3D) | SDK that runs 9 geometry checks on every 3D-printed part before approval. Two apps are built on it: Mold & Magic and BenchKeeper. | Python |
+| [**Realtime Voice Translation Calls**](https://github.com/rajeevkumar-05/realtime-voice-translation-calls) | Live voice calls translated between English, Hindi and Kannada, with word-by-word subtitles and neural voices. | Python |
+| [**Drug Side Effect Risk Predictor**](https://github.com/rajeevkumar-05/Drug-Side-Effect-Risk-Predictor) | ML application that predicts potential drug side effects and assesses patient risk profiles. | Python, Pandas, NumPy |
+| [**ForgeWeb**](https://github.com/rajeevkumar-05/ForegeWeb) | Full-stack web application with REST APIs, authentication and database integration. | TypeScript, React, Node.js, Express |
+| [**Vigil**](https://github.com/rajeevkumar-05/vigil) | Project built for the "Code for Change" hackathon. | Kotlin |
+| [**Project Management Tool**](https://github.com/rajeevkumar-05/CodeAlpha_Project_Management_Tool) | Full-stack project management tool built during the CodeAlpha internship. | JavaScript |
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=rajeevkumar-05&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-# 🎯 MY DEVELOPMENT PHILOSOPHY
-
-```text
-BUILD
-  ↓
-BREAK
-  ↓
-DEBUG
-  ↓
-LEARN
-  ↓
-IMPROVE
-  ↓
-SHIP
-```
-
-> I don't want to just learn technologies.
-> I want to understand how they work and use them
-> to build meaningful software.
-
----
-
-# 🌱 CURRENT LEARNING
-
-```text
-┌──────────────────────────────────────────────┐
-│              LEARNING PATH                   │
-├──────────────────────────────────────────────┤
-│                                              │
-│  ▸ Advanced DSA                              │
-│  ▸ Backend Engineering                       │
-│  ▸ System Design                             │
-│  ▸ AI / Machine Learning                     │
-│  ▸ Database Systems                          │
-│  ▸ Production-Ready Development              │
-│                                              │
-└──────────────────────────────────────────────┘
-```
-
----
-
-# 🌐 CONNECT WITH ME
+<br/>
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajeevkumar-05)
+<h3>GitHub Activity</h3>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajeev-kumar-88a1252a3/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajeevkumar-05/rajeevkumar-05/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rajeevkumar-05/rajeevkumar-05/output/github-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/rajeevkumar-05/rajeevkumar-05/output/github-snake-dark.svg" width="100%" alt="Snake eating my contribution graph"/>
+</picture>
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rajeev_bhardwaj0611/)
+<img src="https://streak-stats.demolab.com?user=rajeevkumar-05&theme=tokyonight&hide_border=true&background=1a1b27&ring=bb9af7&fire=7aa2f7&currStreakLabel=7aa2f7" width="60%" alt="GitHub streak stats"/>
 
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@RajeevKumar-45-05)
+<img src="https://github-readme-stats.vercel.app/api?username=rajeevkumar-05&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajeevkumar-05&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Most used languages"/>
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajeevkumar642006@gmail.com)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rajeevkumar-05&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
 
-</div>
+<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=rajeevkumar-05&style=flat-square&color=7aa2f7&label=profile+views" alt="Profile views"/>
 
----
-
-<div align="center">
-
-### `BUILD • LEARN • SHIP • REPEAT`
-
-<br>
-
-⭐ Thanks for visiting my profile!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=100&section=footer" width="100%" alt=""/>
 
 </div>
