@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Rajeev Kumar</title>
+  <desc id="desc">Backend, applied AI and secure systems. Computer Science and Engineering, BMSIT&amp;M Bengaluru.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1e"/>
+      <stop offset="1" stop-color="#101a36"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#6d5dfc" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#6d5dfc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b7bff"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1c2747"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="320" rx="18"/></clipPath>
+    <style>
+      .name { font: 700 84px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #e6edf7; letter-spacing: -1.5px; }
+      .tag  { font: 400 30px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #9fb0d4; }
+      .mono { font: 500 22px ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace; fill: #22d3ee; }
+      .edge { stroke: #5b8cff; stroke-width: 1.6; stroke-opacity: 0.55; fill: none; stroke-linejoin: round; }
+      .back { stroke: #5b8cff; stroke-width: 1.2; stroke-opacity: 0.18; fill: none; stroke-dasharray: 4 6; }
+      .node { fill: #9fdcff; }
+      .ring { fill: none; stroke: #8b7bff; stroke-width: 1.2; opacity: 0.08; animation: pulse 6s ease-in-out infinite; }
+      .r2 { animation-delay: 2s; }
+      .r3 { animation-delay: 4s; }
+      @keyframes pulse { 0%, 100% { opacity: 0.06; } 50% { opacity: 0.28; } }
+      @media (prefers-reduced-motion: reduce) { .ring { animation: none; opacity: 0.16; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <rect width="1280" height="320" fill="url(#dots)"/>
+    <rect width="1280" height="320" fill="url(#glow)"/>
+
+    <!-- signal rings -->
+    <circle class="ring"    cx="1040" cy="160" r="140"/>
+    <circle class="ring r2" cx="1040" cy="160" r="178"/>
+    <circle class="ring r3" cx="1040" cy="160" r="216"/>
+
+    <!-- low-poly mesh: hidden edges -->
+    <path class="back" d="M1040 112 L998.4 184 L1081.6 184 Z M1040 112 L944.7 105 M1040 112 L1135.3 105 M998.4 184 L944.7 215 M998.4 184 L1040 270 M1081.6 184 L1135.3 215 M1081.6 184 L1040 270"/>
+    <!-- low-poly mesh: visible edges -->
+    <path class="edge" d="M1040 50 L944.7 105 L944.7 215 L1040 270 L1135.3 215 L1135.3 105 Z"/>
+    <path class="edge" d="M1081.6 136 L998.4 136 L1040 208 Z"/>
+    <path class="edge" d="M1081.6 136 L1040 50 L998.4 136 L944.7 105 M998.4 136 L944.7 215 L1040 208 L1040 270 M1040 208 L1135.3 215 L1081.6 136 L1135.3 105"/>
+    <g class="node">
+      <circle cx="1040" cy="50" r="3.2"/><circle cx="944.7" cy="105" r="3.2"/><circle cx="944.7" cy="215" r="3.2"/>
+      <circle cx="1040" cy="270" r="3.2"/><circle cx="1135.3" cy="215" r="3.2"/><circle cx="1135.3" cy="105" r="3.2"/>
+      <circle cx="1081.6" cy="136" r="3.6"/><circle cx="998.4" cy="136" r="3.6"/><circle cx="1040" cy="208" r="3.6"/>
+    </g>
+
+    <!-- text -->
+    <text class="mono" x="76" y="98">~/rajeevkumar-05</text>
+    <text class="name" x="72" y="184">Rajeev Kumar</text>
+    <rect x="76" y="206" width="132" height="4" rx="2" fill="url(#accent)"/>
+    <text class="tag" x="76" y="256">Backend · Applied AI · Secure systems</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="18" fill="none" stroke="#1f2a4d"/>
+</svg>
